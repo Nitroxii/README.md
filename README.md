@@ -97,11 +97,14 @@
       </a>
     </li>
     <br>
-    <li>
-      <a href="mailto:nezar.mgh07@gmail.com?subject=Hola%20Nezar&body=Quería%20contactarte%20a%20través%20de%20este%20correo.">
-        <img alt="Gmail: alu.nezar.mghari" src="https://img.shields.io/badge/Gmail%3A%20alu.nezar.mghari-red?style=for-the-badge&logo=gmail&logoColor=white&color=red">
-      </a>
-    </li>
+<li>
+  <a href="mailto:nezar.mgh07@gmail.com?subject=Contacto%20desde%20GitHub&body=Hola%20Nezar%2C%0A%0AQuería%20contactarte%20a%20través%20de%20tu%20perfil%20de%20GitHub.">
+    <img
+      alt="Gmail: nezar.mgh07@gmail.com"
+      src="https://img.shields.io/badge/Gmail%3A%20nezar.mgh07%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"
+    >
+  </a>
+</li>
   </ul>
 </div>
 
